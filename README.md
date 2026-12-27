@@ -37,47 +37,113 @@
 
 ---
 
+
 ## 👨‍💻 About Me
 
-<img align="right" width="175" src="https://skillicons.dev/icons?i=java,spring,react,mysql&perline=2" />
+<div align="center">
 
-Hello! I'm **Asharful Khan**, a Java Full Stack Developer passionate about building modern, reliable and user-friendly software applications.
+### Hi, I'm Asharful Khan 👋
 
-I enjoy solving problems through code and working across frontend and backend technologies.
+Building modern web applications with **Java, Spring Boot, React.js and MySQL**.
 
-- 🔭 Currently developing **SecureBank**
-- 💻 Working with Java and Spring Boot
-- 🎨 Building frontend interfaces using React.js
-- 🔌 Interested in REST API development
-- 🗄️ Working with MySQL databases
-- 🌱 Continuously learning and improving
-- 🎯 Focused on becoming a strong software engineer
+I enjoy designing reliable backend systems, developing clean user interfaces, and turning ideas into practical software.
 
-<br clear="right"/>
+<br/>
+
+<img src="https://img.shields.io/badge/FOCUS-Full%20Stack%20Development-2563EB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/BUILDING-SecureBank-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
+<img src="https://img.shields.io/badge/MINDSET-Always%20Learning-7C3AED?style=for-the-badge" />
+
+</div>
+
 
 ---
-
 ## ⚡ Technology Stack
 
 <div align="center">
 
-### Programming Languages
+<table>
+<tr>
+<td align="center" valign="top" width="25%">
 
-<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=dark" />
+<img src="https://img.shields.io/badge/💻_PROGRAMMING_LANGUAGES-1F6FEB?style=for-the-badge" />
 
-### Backend Engineering
+<br/><br/>
 
-<img src="https://skillicons.dev/icons?i=spring,hibernate,maven&theme=dark" />
+<img src="https://skillicons.dev/icons?i=java,js,html,css&theme=dark&perline=2" />
 
-### Frontend Engineering
+</td>
 
-<img src="https://skillicons.dev/icons?i=react,bootstrap&theme=dark" />
+<td align="center" valign="top" width="25%">
 
-### Database & Developer Tools
+<img src="https://img.shields.io/badge/⚙️_BACKEND_DEVELOPMENT-6DB33F?style=for-the-badge" />
 
-<img src="https://skillicons.dev/icons?i=mysql,git,github,postman,vscode&theme=dark" />
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=spring,hibernate,maven,gradle&theme=dark&perline=2" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
+<img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" />
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+
+</td>
+
+<td align="center" valign="top" width="25%">
+
+<img src="https://img.shields.io/badge/🎨_FRONTEND_DEVELOPMENT-8957E5?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=react,redux,bootstrap,tailwind&theme=dark&perline=2" />
+
+</td>
+
+<td align="center" valign="top" width="25%">
+
+<img src="https://img.shields.io/badge/🗄️_DATABASE_TECHNOLOGIES-4479A1?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark&perline=2" />
+
+</td>
+</tr>
+
+<tr>
+<td align="center" valign="top" colspan="2" width="50%">
+
+<img src="https://img.shields.io/badge/🛠️_DEVELOPER_TOOLS_&_IDEs-FF6C37?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,idea,eclipse,npm&theme=dark&perline=4" />
+
+</td>
+
+<td align="center" valign="top" colspan="2" width="50%">
+
+<img src="https://img.shields.io/badge/🧠_CORE_COMPUTER_SCIENCE-8957E5?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/OOP-1F6FEB?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data_Structures-8957E5?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Collections-0969DA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Multithreading-FF8C00?style=for-the-badge" />
+<img src="https://img.shields.io/badge/JDBC-4479A1?style=for-the-badge" />
+
+</td>
+</tr>
+</table>
 
 </div>
+
+---
 
 ---
 
